@@ -1,9 +1,0 @@
-<resources>
-    <style name="PlayTimeTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">#2878B8</item>
-        <item name="android:windowSplashScreenBackground">#2878B8</item>
-        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_playtime</item>
-        <item name="android:colorAccent">#1E659B</item>
-        <item name="android:windowLightStatusBar">true</item>
-    </style>
-</resources>

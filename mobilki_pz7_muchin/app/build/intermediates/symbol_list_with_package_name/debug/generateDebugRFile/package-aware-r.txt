@@ -1,7 +1,0 @@
-ru.muchin.mobilki_pz7_muchin
-drawable art_plan
-drawable art_play
-drawable art_team
-drawable ic_playtime
-style PlayTimeTheme
-xml network_security
